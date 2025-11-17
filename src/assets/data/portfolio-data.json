@@ -1,0 +1,101 @@
+{
+  "user": {
+    "name": "Pratik Daulat Nere",
+    "role": "Frontend Developer",
+    "location": "Pune, Maharashtra, India",
+    "email": "pdnere2108@gmail.com",
+    "phone": "+91 8378037917",
+    "linkedin": "https://linkedin.com/pratik-nere",
+    "about": {
+      "summary": "Experienced React & Angular developer with 2 years of frontend experience..."
+    }
+  },
+  "experience": [
+    {
+      "title": "Software Developer",
+      "position": "Frontend Developer",
+      "company": "Cybage Software Pvt Ltd",
+      "companyUrl": "https://www.cybage.com/",
+      "location": "Pune, India",
+      "startDate": "Nov 2023",
+      "endDate": "Present",
+      "duration": "Nov 2023 - Present",
+      "description": "Contributed to a large-scale hotel booking platform using Angular and micro-frontend architecture.",
+      "responsibilities": [
+        "Optimized application performance using lazy loading.",
+        "Implemented pagination, filtering, and advanced data handling using RxJS.",
+        "Ensured responsive UI using Angular Material and Bootstrap."
+      ]
+    }
+  ],
+
+  "projects": [
+    {
+      "title": "Hotel Channel Management System",
+      "description": "Developed a modular, micro-frontend architecture for hotel booking and management with Angular and REST APIs.",
+      "technologies": ["Angular", "RxJS", "Bootstrap", "REST APIs"]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Tech in Computer Engineering",
+      "institute": "R. C. Patel Institute Of Technology, Shirpur",
+      "cgpa": "8.16",
+      "startDate": "2019",
+      "endDate": "2023",
+      "year": "2023",
+      "description": "Completed a 4-year engineering degree focused on software development, data structures, and full-stack projects."
+    },
+    {
+      "degree": "HSC (Higher Secondary Certificate) – Science",
+      "institute": "R. C. Patel Jr. College, Shirpur",
+      "cgpa": "75.65%",
+      "startDate": "2017",
+      "endDate": "2019",
+      "year": "2019",
+      "description": "Completed 12th Science with a strong foundation in mathematics, physics, and computer basics."
+    }
+  ],
+  "skills": {
+    "frontendFrameworks": ["Angular 2+", "React", "Bootstrap"],
+    "frontendTechnologies": ["HTML5", "CSS3", "TypeScript", "JavaScript"],
+    "backendTechnologies": ["Java", "Spring Boot"],
+    "databases": ["MySQL", "MongoDB"],
+    "versionControl": ["Git", "GitHub", "Bitbucket"]
+  },
+
+  "personalprojects": [
+    {
+      "id": "101",
+      "title": "TaskFlow – Team Task Management App",
+      "tags": ["Angular", "RxJS", "Material", "Node.js"],
+      "description": "A Trello-style task management web app with drag-and-drop boards, real-time updates, filters, and user roles. Built with Angular standalone components and RxJS state handling.",
+      "url": "",
+      "repo": "https://github.com/pratiknere/taskflow"
+    },
+    {
+      "id": "102",
+      "title": "FitTrack – Fitness & Diet Planner",
+      "tags": ["React", "Typescript", "Tailwind", "Firebase"],
+      "description": "A fitness tracking dashboard where users can log workouts, calculate macros, track calories, and visualize progress with charts. Includes authentication and cloud storage.",
+      "url": "",
+      "repo": "https://github.com/pratiknere/fittrack"
+    },
+    {
+      "id": "103",
+      "title": "HotelHub – Mini Hotel Booking System",
+      "tags": ["Angular", "Bootstrap", "REST APIs"],
+      "description": "A hotel booking mini-platform featuring room listing, filters, pagination, booking flow, and admin dashboard. Demonstrates real-world domain experience aligned with hotel systems.",
+      "url": "",
+      "repo": "https://github.com/pratiknere/hotelhub"
+    },
+    {
+      "id": "104",
+      "title": "DevHire – Job Search & Resume Builder",
+      "tags": ["React", "Tailwind", "Express.js", "MongoDB"],
+      "description": "A job search portal where candidates can generate ATS-friendly resumes, search jobs by skill, and save profiles. Focused on full-stack capabilities and recruiter-facing features.",
+      "url": "",
+      "repo": "https://github.com/pratiknere/devhire"
+    }
+  ]
+}

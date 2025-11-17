@@ -1,0 +1,69 @@
+<section id="contact" class="scroll-mt-20 flex flex-col gap-6">
+  <h2 class="text-3xl font-bold text-neutral-100">Contact Me</h2>
+
+  <form
+    [formGroup]="contactForm"
+    (ngSubmit)="onSubmit()"
+    class="flex flex-col gap-4 rounded-lg bg-neutral-900/50 p-5 backdrop-blur-md border border-neutral-800"
+  >
+    <!-- Name -->
+    <div class="flex flex-col gap-1">
+      <label class="text-sm font-medium text-neutral-400">Your Name</label>
+      <input
+        type="text"
+        formControlName="name"
+        placeholder="Enter your name"
+        class="rounded-md bg-neutral-800 px-3 py-2 text-neutral-200 focus:outline-none focus:ring focus:ring-cyan-600"
+      />
+      <small
+        class="text-red-400"
+        *ngIf="contactForm.get('name')?.touched && contactForm.get('name')?.invalid"
+      >
+        Name is required.
+      </small>
+    </div>
+
+    <!-- Email -->
+    <div class="flex flex-col gap-1">
+      <label class="text-sm font-medium text-neutral-400">Email Address</label>
+      <input
+        type="email"
+        formControlName="email"
+        placeholder="you@example.com"
+        class="rounded-md bg-neutral-800 px-3 py-2 text-neutral-200 focus:outline-none focus:ring focus:ring-cyan-600"
+      />
+      <small
+        class="text-red-400"
+        *ngIf="contactForm.get('email')?.touched && contactForm.get('email')?.invalid"
+      >
+        Enter a valid email.
+      </small>
+    </div>
+
+    <!-- Message -->
+    <div class="flex flex-col gap-1">
+      <label class="text-sm font-medium text-neutral-400">Message</label>
+      <textarea
+        formControlName="message"
+        rows="5"
+        placeholder="Write your message..."
+        class="rounded-md bg-neutral-800 px-3 py-2 text-neutral-200 focus:outline-none focus:ring focus:ring-cyan-600"
+      ></textarea>
+      <small
+        class="text-red-400"
+        *ngIf="contactForm.get('message')?.touched && contactForm.get('message')?.invalid"
+      >
+        Message must be at least 10 characters.
+      </small>
+    </div>
+
+    <!-- Submit Button -->
+    <button
+      type="submit"
+      [disabled]="contactForm.invalid"
+      class="mt-2 rounded-md bg-cyan-600 px-4 py-2 font-semibold text-neutral-100 transition-all hover:bg-cyan-500 disabled:cursor-not-allowed disabled:bg-neutral-700"
+    >
+      Send Message
+    </button>
+  </form>
+</section>

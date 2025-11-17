@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color: theme(colors.neutral.700);
+}
+::-webkit-scrollbar {
+  @apply h-1 w-1 border;
+}
+::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 6px transparent;
+}
+::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background: var(--color);
+  outline: 0;
+}
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: radial-gradient(circle at 20% 30%, #0d1117, #000000 70%);
+  background-attachment: fixed;
+  color: #e5e7eb;
+}
+
+/* Optional: subtle grid overlay (coder effect) */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(#ffffff10 1px, transparent 1px),
+              linear-gradient(90deg, #ffffff10 1px, transparent 1px);
+  background-size: 40px 40px;
+  pointer-events: none;
+  z-index: -1;
+  opacity: 0.15;
+}
+.code-snippets {
+  position: fixed;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.12;
+  font-family: monospace;
+  animation: snippet-float 12s linear infinite alternate;
+}
+
+.code-snippets.top-left {
+  top: 20px;
+  left: 20px;
+}
+
+.code-snippets.bottom-right {
+  bottom: 20px;
+  right: 20px;
+}
+
+.code-snippets > div {
+  font-size: 0.9rem;
+  color: #00eaff;
+}
+
+@keyframes snippet-float {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-30px); }
+}
+
+
+/* Optional: floating binary particles */
+@keyframes float {
+  0% { transform: translateY(0px) translateX(0px); }
+  100% { transform: translateY(-20px) translateX(10px); }
+}
+
+.code-particles {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  font-family: monospace;
+  color: #00eaff20;
+  z-index: -1;
+  animation: float 6s infinite alternate ease-in-out;
+}
+

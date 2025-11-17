@@ -1,0 +1,48 @@
+<section class="flex flex-row-reverse items-center justify-between gap-10 scroll-mt-20">
+  <!-- Image -->
+  <img src="../../../../../assets/profile.JPG" alt="Pratik Nere profile image" width="150" height="150"
+    class="rounded-full border-4 border-cyan-500 animate-profile" />
+
+  <!-- Left Content -->
+  <div class="flex flex-col gap-4 max-w-xl">
+    <div>
+      <span class="text-sm font-semibold text-neutral-400 md:text-base">
+        Hey! I'm
+      </span>
+      <h1 class="text-5xl font-semibold md:text-6xl">
+        {{ user.name }}
+      </h1>
+    </div>
+
+    <!-- <h2 class="text-lg text-cyan-500 md:text-xl">
+      {{ user.role }}
+    </h2> -->
+    <h2 class="text-lg text-cyan-500 md:text-xl">
+      <span id="roleText"></span>
+    </h2>
+
+
+    <p class="text-sm font-semibold text-neutral-400 md:text-base">
+      {{ user.about.summary }}
+    </p>
+
+    <!-- Social Links -->
+    <div class="flex gap-3 pt-2">
+      <app-link-button href="https://www.linkedin.com/in/pratik-nere/" title="Linkedin page">
+        <app-linkedin-icon class="h-5" />
+      </app-link-button>
+
+      <app-link-button href="" title="X/Twitter page">
+        <app-x-icon class="h-5" />
+      </app-link-button>
+
+      <app-link-button href="" title="Github profile">
+        <app-github-icon class="h-5" />
+      </app-link-button>
+
+      <app-link-button href="../../../../../assets/data/Pratik_D_Nere_Resume.pdf" title="Resume">
+        <app-file-icon class="h-5 w-5" />
+      </app-link-button>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,10 @@
+<section id="projects">
+      <app-title>Projects</app-title>
+      <ul class="mt-10 flex flex-col gap-3">
+        @for (project of projects; track $index) {
+          <li>
+            <app-project [project]="project" />
+          </li>
+        }
+      </ul>
+    </section>
